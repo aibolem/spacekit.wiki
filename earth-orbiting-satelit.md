@@ -1,4 +1,4 @@
-ЭÅ₽$€ & мо_о²н einfach moOH, weither$ moon 
+ЭÅ₽$€ & мо_о²н einfach mიOH, weither$ moon 
 
 
 https://aibolem.github.io/spacekit/examples/earth_moon/index.html
