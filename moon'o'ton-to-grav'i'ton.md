@@ -23,6 +23,6 @@ Parodistic image how so called "Ame₽ican$" moved space rocks 'for all mankind'
 
 ![image](https://github.com/aibolem/spacekit/assets/102619282/0404c94b-787a-4469-b1d6-ee9519224b77)
 
-if you miss somthing do not hesitate find me in Paris! letters by side 'Ли' is georgien.
+if you miss somthing do not hesitate find me in Paris! letters by side 'Ли' is georgien. they are not for public use, but like many things ...
 
 Ли [ირაკლი]
