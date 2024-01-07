@@ -19,9 +19,10 @@ _ rocks or just a flyng  mountine no matter, from now! thats how we can change a
 
 ![image](https://github.com/aibolem/spacekit/assets/102619282/3da343e9-16a8-4763-b4e9-cf513876ef4c)
 
-Parodistic image how so called "Ame₽ican$" moved space rocks 'for all mankind'. great episodes [serial moovie] but I guess to move SkyRocks need a bit of so called gens, coded to mankinds genome or my genome:
+Parodistic image how so called "Ame₽ican$" moved space rocks 'for all mankind'. great episodes [serial moovie] but I guess to move SkyRocks needed knowledge, wich is 'kodAd i mig', or a bit of so called gens, where info saved like in repositorys! inf® coded to mankinds genome or my genome at that so called 'Trouble', wich for my grand parents should be too easy! I not think extra wires will hold skyrocks conected to engine, but serial is a great:
 
 ![image](https://github.com/aibolem/spacekit/assets/102619282/0404c94b-787a-4469-b1d6-ee9519224b77)
 
+if you miss somthing do not hesitate find me in Paris! letters by side 'Ли' is georgien.
 
 Ли [ირაკლი]
