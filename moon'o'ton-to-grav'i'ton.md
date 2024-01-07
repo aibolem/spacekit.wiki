@@ -5,7 +5,10 @@ https://aibolem.github.io/spacekit/examples/earth_moon/index.html
 ](https://aibolem.github.io/spacekit/examples/earth_moon/index.html)
 
 new remembarings at 2024 01 07 [2024 JanuarY 07]: off course I remember it a while ago, but had hope friends will be came; together better to remember! but, I guess I have to say how it is: so ...
-_ rocks or just a flyng  mountine no matter, from now! thats how we can change a direqtory ... with or without tuff guys spaceship arrive near the rocky object and begun speaning around like on it's orbit! I think Newton was nearby this [my] mind when he calculate this [see formule].
+_ rocks or just a flyng  mountine no matter, from now! thats how we can change a direqtory ... with or without tuff guys spaceship arrive near the rocky object and begun speaning around like on it's orbit! I think Newton was nearby this [my] mind when he calculate this [see formule]. I will explain it on wordiginal Physi©hemie language [enad ₽RuS$iAჼ физикА©hemiЭ€]: 
+Дополнительная информация: [орбита Кеплера](https://en.wikipedia.org/wiki/Kepler_orbit) , [уравнение орбиты](https://en.wikipedia.org/wiki/Orbit_equation) и [первый закон Кеплера.](https://en.wikipedia.org/wiki/Kepler%27s_first_law)
+
+Следующий вывод применим к такой эллиптической орбите. Мы начнем только с закона гравитации [Ньютона](https://en.wikipedia.org/wiki/Classical_mechanics) , утверждающего, что гравитационное ускорение по направлению к центральному телу связано с обратной величиной квадрата расстояния между ними, а именно 
 
 ![image](https://github.com/aibolem/spacekit/assets/102619282/23decae2-d595-4b8e-84fd-070976fa2a61)
 
