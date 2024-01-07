@@ -1,0 +1,13 @@
+https://aibolem.github.io/spacekit/examples/earth_moon/index.html
+
+
+[![image](https://github.com/aibolem/spacekit/assets/102619282/8309cffa-e246-4058-a6e1-060a895072a3)
+](https://aibolem.github.io/spacekit/examples/earth_moon/index.html)
+
+new remembarings at 2024 01 07 [2024 JanuarY 07]: off course I remember it a while ago, but had hope friends will be came; together better to remember! but, I guess I have to say how it is: so ...
+_ rocks or just a flyng  mountine no matter, from now! thats how we can change a direqtory ... with or without tuff guys spaceship arrive near the rocky object and begun speaning around like on it's orbit! I think Newton was nearby this [my] mind when he calculate this [see formule].
+
+![image](https://github.com/aibolem/spacekit/assets/102619282/23decae2-d595-4b8e-84fd-070976fa2a61)
+
+
+![image](https://github.com/aibolem/spacekit/assets/102619282/3da343e9-16a8-4763-b4e9-cf513876ef4c)
