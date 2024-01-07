@@ -10,7 +10,9 @@ _ rocks or just a flyng  mountine no matter, from now! thats how we can change a
 
 Следующий вывод применим к такой эллиптической орбите. Мы начнем только с закона гравитации [Ньютона](https://en.wikipedia.org/wiki/Classical_mechanics) , утверждающего, что гравитационное ускорение по направлению к центральному телу связано с обратной величиной квадрата расстояния между ними, а именно 
 
-![image](https://github.com/aibolem/spacekit/assets/102619282/23decae2-d595-4b8e-84fd-070976fa2a61)
+[![image](https://github.com/aibolem/spacekit/assets/102619282/23decae2-d595-4b8e-84fd-070976fa2a61)
+](https://en.wikipedia.org/wiki/Orbit)
 
+*наверное не зря моделирую ОппА и ОммА, тойсть ДЭДуШКу и бАбуШКА, вот были бы друзия Ли из g₽узиЯ®₾ი рядышком* 
 
 ![image](https://github.com/aibolem/spacekit/assets/102619282/3da343e9-16a8-4763-b4e9-cf513876ef4c)
