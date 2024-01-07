@@ -21,8 +21,11 @@ _ rocks or just a flyng  mountine no matter, from now! thats how we can change a
 
 Parodistic image how so called "Ame₽ican$" moved space rocks 'for all mankind'. great episodes [serial moovie] but I guess to move SkyRocks needed knowledge, wich is 'kodAd i mig', or a bit of so called gens, where info saved like in repositorys! inf® coded to mankinds genome or my genome at that so called 'Trouble', wich for my grand parents should be too easy! I not think extra wires will hold skyrocks conected to engine, but serial is a great:
 
-![image](https://github.com/aibolem/spacekit/assets/102619282/0404c94b-787a-4469-b1d6-ee9519224b77)
+[![image](https://github.com/aibolem/spacekit/assets/102619282/0404c94b-787a-4469-b1d6-ee9519224b77)
+](https://echo.jpl.nasa.gov/asteroids/2005WJ56/2005WJ56_planning.html)
 
 if you miss somthing do not hesitate find me in Paris! letters by side 'Ли' is georgien. they are not for public use, but like many things ...
+
+
 
 Ли [ირაკლი]
