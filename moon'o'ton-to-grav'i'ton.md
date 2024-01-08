@@ -19,7 +19,7 @@ _ rocks or just a flyng  mountine no matter, from now! thats how we can change a
 
 ![image](https://github.com/aibolem/spacekit/assets/102619282/3da343e9-16a8-4763-b4e9-cf513876ef4c)
 
-Parodistic image how so called "Ame₽ican$" moved space rocks 'for all mankind'. great episodes [serial moovie] but I guess to move SkyRocks needed knowledge, wich is 'kodAd i mig', or a bit of so called gens, where info saved like in repositorys! inf® coded to mankinds genome or my genome at that so called 'Trouble', wich for my grand parents should be too easy! I not think extra wires will hold skyrocks conected to engine, but serial is a great:
+Parodistic image how so called "Ame₽ican$" moved space rocks 'for all mankind'. great episodes [serial moovie] but I guess to move SkyRocks needed knowledge, wich is 'kodAd i mig', or a bit of so called gens, where info saved like in repositorys! inf® coded to mankinds genome or my genome at that so called 'Trouble' [труба_Ли кажеться ПРО_бЛè_мо_й? промышленной мукой омы, тойсь бабушкА? 9а9ушкА тойсть нанушкА ушко как 9 и прямо похоже ведь hераклоглифы и вашы как и нашы и нашА©: так что трубаЛи это вероятно научная абревиатура искажённая пролетай, чтоб свалить на жённа_Я? почему языки и кажуться не полными по отдельности а нужно енад по Шведский enad = вместе, тойсть как в информатике, для конкретной задачи свой коД и .html ещё и hимическ_А_Я ТБЛиЦА МенДе Лёв; хтмл ведь. П₽окированного в рок©и моунти© ... для ещё одной енад, H²O уже ЭНАД ჼА₽Аge©. еh, по два института дал закончить, стадА* филологов и разных спецов, но они всё в актёры играть то сосёдку, то ещё кого, а своё не хтят. жаль. а я винститут ТамаДев хочу в МосквАР открить, ведь я один такойлинк буду от толстого Лёвы ... ], wich for my grand parents should be too easy! I not think extra wires will hold skyrocks conected to engine, but serial is a great:
 
 [![image](https://github.com/aibolem/spacekit/assets/102619282/0404c94b-787a-4469-b1d6-ee9519224b77)
 ](https://echo.jpl.nasa.gov/asteroids/2005WJ56/2005WJ56_planning.html)
@@ -27,5 +27,9 @@ Parodistic image how so called "Ame₽ican$" moved space rocks 'for all mankind'
 if you miss somthing do not hesitate find me in Paris! letters by side 'Ли' is georgien. they are not for public use, but like many things ...
 
 
+*стадА = stad, burg på svenska
+
 
 Ли [ირაკლი]
+
+
