@@ -13,7 +13,7 @@ _ rocks or just a flyng  mountine no matter, from now! thats how we can change a
 [![image](https://github.com/aibolem/spacekit/assets/102619282/23decae2-d595-4b8e-84fd-070976fa2a61)
 ](https://en.wikipedia.org/wiki/Orbit)
 
-*наверное не зря моделирую ОппА и ОммА, тойсть ДЭДуШКу и бАбуШКА, вот были бы друзия Ли из g₽узиЯ®₾ი рядышком. и БА₽Пу звали: 'LEO = low earth orbit'* 
+*наверное не зря моделирую ОппА и ОммА, тойсть ДЭДуШКу и бАбуШКА, вот были бы друзия Ли из g₽узиЯ®₾ი рядышком. [Orbital_elements](https://en.wikipedia.org/wiki/Orbital_elements)* 
 
 # H²o раз их / вас ниету, не дадим же планете пропасть ... жаль ... ведь вмиесте веселей. а ты лей, а ты лей ... ვეტყოდი აქინე რომ იყვნენ ... ისაო, ესაო, ასოთა მბრძანებელშა ვარო, იქ ისტერიჩკავო ... ყასბინ გოგომა ... გაამოთ! მაგრამ აქითაც გამეიხედეთ svp, ნუ დაღუპავთ [©еЛиПтиск ДвоРБит = ПриБЛиЖАемся с Права Астеройд Удаляеться в Лево ... мм ჸი ჸიჼ ](https://en.wikipedia.org/wiki/Earth#/media/File:Seasons1.svg)!
 
