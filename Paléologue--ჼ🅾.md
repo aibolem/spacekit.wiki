@@ -22,6 +22,11 @@ I remember about hi pressure drilling to create 🅾   OCTPABÅPДC ICELANgS �
 
 https://aibolem.github.io/spacekit/PALEOMAP%20PaleoAtlas%20for%20GPlates%20v3.pdf
 
+https://dinosaurpictures.org/ancient-earth#105
+
+![image](https://github.com/aibolem/spacekit/assets/102619282/95562a44-ef3c-496e-b938-5cbc530988b9)
+
+
 ₾იჼ™ 
 
 
