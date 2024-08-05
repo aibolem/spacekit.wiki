@@ -10,7 +10,7 @@ https://barionleg.github.io/PhysicsSimulations/ultraphysics/index.html
 
 ![image](https://github.com/user-attachments/assets/17476b30-0244-4853-aad1-8d0c1c2a6adf)
 
-[Ray Optics Simulation](https://ricktu288.github.io/ray-optics/simulator/)
+[Ray Optics Simulation on Wordiguinal Phy_Che Sky Ski 🎿 Pycckuü Пп_Русский by PO©CuЯн ИРАССИАЯ, бАРгенЕuр DBÅRgeniEure](https://ricktu288.github.io/ray-optics/simulator/)
 
 [exemple 🌈 RAiNBOW](https://phydemo.app/ray-optics/simulator/#rainbows)
 
@@ -43,3 +43,19 @@ https://barionleg.github.io/PhysicsSimulations/ultraphysics/index.html
 [Desmos Scientific Calculator](https://www.desmos.com/scientific)
 
 ![image](https://github.com/user-attachments/assets/e82d5e7d-87f9-4f76-b579-b4aff962e4c5)
+
+VÄdErstations hagelavdelning SETჸVA by SiTჸVA QARიтвэЛи©
+
+Nuskhuri
+
+![image](https://github.com/user-attachments/assets/2eb42f48-438d-419a-9fb0-8e8f9f82e58f)
+
+Mkhedruli
+
+![image](https://github.com/user-attachments/assets/0517358d-f445-49ff-b997-7788459fbcce)
+
+Nuskhuri
+
+![image](https://github.com/user-attachments/assets/9361752d-3159-4467-8133-24795a4439bc)
+
+იкриЛиК რომელიც რევერსალური აბრევიატურებით ჟღერს KN (can) Ли (Lee) 💻 (пк) ркი (Fe), სადაც საუბარია ჩვენს საერთო გენეტიკურ წინაპარზე, რომელიც არა მხოლოდ ღРублия_ши მოღვაწეობდა, არამედ ჯო რე ონ JÅ ₽ ÖN; mm ...
