@@ -1,4 +1,4 @@
-[Welcome to the spacekit  wiki!](https://github.com/aibolem/spacekit/wiki)
+# [Welcome to the spacekit wiki!](https://github.com/aibolem/spacekit/wiki)
 
 https://aibolem.github.io/spacekit/examples/saturn/index.html
 
