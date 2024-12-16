@@ -1,5 +1,22 @@
 # [Welcome to the spacekit wiki!](https://github.com/aibolem/spacekit/wiki)
 
+https://aibolem.github.io/spacekit/
+
+
+![image](https://github.com/user-attachments/assets/f17ead16-d2f9-41e6-a13b-0360d5eca16e)
+
+
+![image](https://github.com/user-attachments/assets/d388eb05-f896-4658-b936-ec1e9ac5564b)
+
+
+![image](https://github.com/user-attachments/assets/587dda10-d7ac-4ad4-9bbe-0330550df868)
+
+
+https://aibolem.github.io/spacekit/examples/basic_asteroid_earth_flyby/index.html
+
+![image](https://github.com/user-attachments/assets/6853ba6e-22bd-441a-96cf-ff45dce0d345)
+
+
 https://aibolem.github.io/spacekit/examples/saturn/index.html
 
 
