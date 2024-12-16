@@ -14,6 +14,11 @@ https://en.wikipedia.org/wiki/List_of_nearest_exoplanets
 
 ![250lys](https://github.com/user-attachments/assets/90eeb095-45b7-4388-8546-013b71baee3b)
 
+https://exoplanetarchive.ipac.caltech.edu/cgi-bin/atmospheres/nph-firefly?atmospheres
+
+https://exoplanetarchive.ipac.caltech.edu/overview/GJ%200680
+
+https://barionleg.github.io/sunburst-chart/example/planets/indexII.html
 
 GTM‐NXV5HFPP  
 
