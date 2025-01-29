@@ -1,5 +1,7 @@
 # [Welcome to the spacekit wiki!](https://github.com/aibolem/spacekit/wiki)
 
+https://cloud.maptiler.com/maps/
+
 https://aibolem.github.io/spacekit/
 
 
