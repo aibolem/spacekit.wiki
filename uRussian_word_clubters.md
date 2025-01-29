@@ -32,4 +32,6 @@ https://barionleg.github.io/uRussian_word_clubters/index.html
 
 
 
+https://aibolem.github.io/chart-nuclide/example/craters_map.svg
+
 ![image](https://github.com/user-attachments/assets/f9e3d65d-1753-46c3-b51a-ab16aa7fa0ba)
