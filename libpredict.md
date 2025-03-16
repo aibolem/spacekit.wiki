@@ -28,3 +28,8 @@ https://db.satnogs.org/satellites/
 https://launchpad.net/~ryeng/+archive/ubuntu/libpredict
 
 ![image](https://github.com/user-attachments/assets/c845b577-6f2d-41d3-8754-f96ba19c23ac)
+
+https://www.youtube.com/watch?v=zWTWK8eZ1eI
+
+![image](https://github.com/user-attachments/assets/e5d582ee-85fb-4b57-8e12-2442da9ca89a)
+
