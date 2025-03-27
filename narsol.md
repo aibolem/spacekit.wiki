@@ -1,4 +1,4 @@
-[Welcome to NÄRSOL on our SPACECRAFT ](https://github.com/aibolem/spacekit/wiki/narsol/_edit)
+[Welcome to NÄRSOL on our SPACECRAFT ](https://github.com/aibolem/spacekit/wiki/narsol/)
 
 
 https://aibolem.github.io/spacekit/examples/nearest_solar/index.html
