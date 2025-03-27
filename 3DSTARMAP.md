@@ -7,4 +7,4 @@ https://aibolem.github.io/spacekit/examples/3dstarmap/index.html
 
 
 
-see Tableau.com on barionleg Aibolem
+[see Tableau.com on barionleg Aibolem](https://github.com/aibolem/spacekit/wiki/tableau%E2%80%90com_3dSTARMAP)
