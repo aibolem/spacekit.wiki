@@ -47,7 +47,7 @@ https://spaceonyourfaceinyourplace.wordpress.com/2019/12/14/the-nearest-stars-tw
 
 ![image](https://github.com/user-attachments/assets/a4436397-1c35-4b17-b655-52bd68e3000f)
 
-NearestStars-CC-BY-NC-ND.pdf
-
+Map_Nearest_Stars.pdf
 ![image](https://github.com/user-attachments/assets/c4025825-39dc-496a-9d15-4cf68de69b7c)
+
 
