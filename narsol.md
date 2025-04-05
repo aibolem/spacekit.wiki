@@ -1,5 +1,10 @@
 [Welcome to NÄRSOL on our SPACECRAFT ](https://github.com/aibolem/spacekit/wiki/narsol/)
 
+to made smoothed zoom see: [map‐zoom‐pan‐t](https://github.com/aibolem/spacekit/wiki/map‐zoom‐pan‐t/)
+
+![image](https://github.com/user-attachments/assets/087aeaad-ad4c-4f5f-b16d-e3b859770eca)
+
+
 
 https://aibolem.github.io/spacekit/examples/nearest_solar/index.html
 
