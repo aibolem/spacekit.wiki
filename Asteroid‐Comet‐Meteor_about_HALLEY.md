@@ -5,9 +5,16 @@
 I knew Commet HalleY have to arrive at 2076, but today I find out it will hapends at 2061's 28'th Jully by modern Grigorujan Calendar; 
  At that moon, bÅvP (bÅvP eller boende och vridande Planet) or even it could be a huge Asteroid, I live at the time, there is 13 moon phases, but month are shorted to the 12, because of some other factors, not attached to Metrology or Meteorology; even probably early builded replicas like planetariums, concert sales or Ckulturhuset are used for other purposes and at all I not reject, that all so called sciense are minimized to theatral scens, and different peoples groups casting to play satiric short roles in retranslated so called Tv's or Cable Video Sendnungs; I guess even different epochues and neigthbour or not neighbour planets, moons, asteroids and habitable meteores Teleported_Telemetric_or_data_Signals are also retranslated like a lokal ... at many societys peoples groups thinking that survive strongest; but they not thinked about a past, that grat murseum_Citys & Ackadembourgs not builded on that principals ... I guess many or even almost all literature creations was token like a history, wich I call histeria and it is different thema, then I would like to registrate at my digital dairy. 
 
-What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_метеорит) 
+What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_метеорит) exploded in atmosphere over [Vanavara](https://www.flightconnections.com/sv/flyg-fran-ses-till-vaq) at year 1908 was the part of [HalleY](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?des=1P)
 
-![image](https://github.com/user-attachments/assets/e045e8d8-8ee6-4644-8a25-66a7d8e6c34a)
+[![image](https://github.com/user-attachments/assets/f557af98-79e2-4a9a-9d9d-fa3cd629849e)
+](https://en.wikipedia.org/wiki/Halley%27s_Comet#/media/File:Lspn_comet_halley.jpg)
 
+ wich baipass at 1910, as well at 1908 bypass also [Encke](http://www.aerith.net/comet/catalog/index-periodic.html)
+
+(du not mix with asteroid [Eckert](https://3d-asteroids.space/asteroids/1750-Eckert))
+
+[![image](https://github.com/user-attachments/assets/e045e8d8-8ee6-4644-8a25-66a7d8e6c34a)
+](https://paleohunters.ru/blog/article/tungusskiy-meteorit/)
 
 https://astro.troja.mff.cuni.cz/projects/damit/asteroids/browse
