@@ -10,7 +10,7 @@ What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_�
 [![image](https://github.com/user-attachments/assets/f557af98-79e2-4a9a-9d9d-fa3cd629849e)
 ](https://en.wikipedia.org/wiki/Halley%27s_Comet#/media/File:Lspn_comet_halley.jpg)
 
- wich baipass at 1910, as well at 1908 bypass also [Encke](http://www.aerith.net/comet/catalog/index-periodic.html)
+ wich baipass at 1910, as well at 1908 bypass also  [Энке](https://ru.wikipedia.org/wiki/Комета_Энке) [Encke](http://www.aerith.net/comet/catalog/index-periodic.html)
 
 (du not mix with asteroid [Eckert](https://3d-asteroids.space/asteroids/1750-Eckert))
 
