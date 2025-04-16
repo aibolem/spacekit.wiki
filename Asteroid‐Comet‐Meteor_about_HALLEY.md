@@ -14,15 +14,22 @@ What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_�
 
 (du not mix with asteroid [Eckert](https://3d-asteroids.space/asteroids/1750-Eckert))
 
+@ other Nordic end is great district [Enskede gård](https://sv.wikipedia.org/wiki/Enskede_gård_(stadsdel)) ... 
+
+[![image](https://github.com/user-attachments/assets/5eec8d52-ffd5-4178-81bc-cf32ded8a303)
+](https://www.stockholmskallan.se/post/9231)
+
+... and all are great talk thema, but at other day!
+
 [![image](https://github.com/user-attachments/assets/e045e8d8-8ee6-4644-8a25-66a7d8e6c34a)
 ](https://paleohunters.ru/blog/article/tungusskiy-meteorit/)
 
-*Vanavara at me associated with [Gällivare](https://geohack.toolforge.org/geohack.php?language=sv&pagename=G%C3%A4llivare&params=67_8_0_N_20_39_0_E_type:city_region:SE) ; why? lern Lomonosov & Mendeleev Physic Chemie d'wårdginal enad languageo at our НИИ landuageo ღРубЛиЯR₾ი. 
+*Vanavara at me associated with [Gällivare LaPpland](https://geohack.toolforge.org/geohack.php?language=sv&pagename=G%C3%A4llivare&params=67_8_0_N_20_39_0_E_type:city_region:SE) ; why? lern Lomonosov & Mendeleev Physic Chemie d'wårdginal enad languageo at our НИИ landuageo ღРубЛиЯR₾ი. Listen my [Audiobooks on ДвАРДгинаЛ Фикик ХимиЯ](https://soundcloud.com/bardavelidze-irakli/obnavlyonnaya-gost-strazh-khovka-etat) or on [d'vårdginal Ångströmm Nordic](https://soundcloud.com/bardavelidze-irakli/241-jahre-av-sjukfosakring-rubliya-georgien-fordraget-pa-svenska), even on [Française Speech, there Skrift is totaly by unknown & m'other :)](https://soundcloud.com/bardavelidze-irakli/241-ans-lassurance-medici-a-traite-de-georgievsk-francaise), then jargon: about creation of [EcohomicA & first MEDICiჼ Insurance Ж" 𒀭'𒀭](https://github.com/barionleg/geat/wiki) Н.З.Ж.Н.Е.
 
 ![image](https://github.com/user-attachments/assets/568bc229-0d46-4c10-97e7-1863219da68a)
 
 [CÅSANÅSTRÄ MÅ₽$](https://barionleg.github.io/caifItaly/#m=4/60.95178/101.90918&l=Y/Ng/Wp&q=60%C2%B054%E2%80%B207%2C%20101%C2%B055%E2%80%B240&r=60.901944/101.927778/N%2060%C2%B054%E2%80%B27%E2%80%B3%20E%20101%C2%B055%E2%80%B240%E2%80%B3)
-скАРты с козанаштре Учите: НОРДЭ©K & Шведский; и конечно жек ЯРЛЗЫК вашых предков рутс с нашегО НИИ Визучения гРАДов в ВысокогОРных МассиВАХ; _ ваах! 
+©KАРты с козанаштре. Учите: НОРДЭ©K & Шведский; и конечно жек ЯРЛЗЫК вашых предков рутс с нашегО НИИ Визучения гРАДов в ВысокогОРных МассиВАХ; _ ваах! 
 
 https://astro.troja.mff.cuni.cz/projects/damit/asteroids/browse
 
