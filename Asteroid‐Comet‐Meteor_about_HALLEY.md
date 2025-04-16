@@ -1,6 +1,6 @@
 [Spacekit: Asteroid‐Comet‐Meteor_about_HALLEY](https://github.com/aibolem/spacekit/wiki/Asteroid%E2%80%90Comet%E2%80%90Meteor_about_HALLEY)
 
-https://raw.githubusercontent.com/aibolem/spacekit/refs/heads/main/docs/kood_books/Halley's_Comet_animation.gif
+[![image](https://raw.githubusercontent.com/aibolem/spacekit/refs/heads/main/docs/kood_books/Halley's_Comet_animation.gif](https://de.wikipedia.org/wiki/Halleyscher_Komet)
 
 [![image](https://github.com/user-attachments/assets/0d9a94e6-db57-4b98-be94-68a589297e21)](https://de.wikipedia.org/wiki/Tunguska-Ereignis)
 
