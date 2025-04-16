@@ -13,3 +13,5 @@ https://github.com/aibolem/circlepack-chart/wiki/ol
 
 [![image](https://github.com/user-attachments/assets/e6f21aff-a5e8-433f-82a5-107dfc185364)
 ](http://www.aerith.net/comet/catalog/index-periodic.html)
+
+[![image](https://raw.githubusercontent.com/aibolem/spacekit/refs/heads/main/docs/kood_books/Halley's_Comet_animation.gif)](https://de.wikipedia.org/wiki/Halleyscher_Komet)
