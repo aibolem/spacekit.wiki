@@ -21,10 +21,14 @@ What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_�
 
 ... and all are great talk thema, but at other day!
 
+[So at next bypass of HalleY at 2061 28 Jully](https://ssd.jpl.nasa.gov/horizons_batch.cgi?batch=1&COMMAND=%2790000030%27&START_TIME=%272061-Jul-28%2017:00%27&STOP_TIME=%272061-Jul-28%2018:00%27&STEP_SIZE=%271%20min%27&QUANTITIES=%2719%27) , I want to launch the Comet Satelite (es) to do gravitational manёver around the Comet, wich will be spin around it, all next time if it ~not achive planet surface~ off course or at course ... 
+
 [![image](https://github.com/user-attachments/assets/e045e8d8-8ee6-4644-8a25-66a7d8e6c34a)
 ](https://paleohunters.ru/blog/article/tungusskiy-meteorit/)
 
-*Vanavara at me associated with [Gällivare LaPpland](https://geohack.toolforge.org/geohack.php?language=sv&pagename=G%C3%A4llivare&params=67_8_0_N_20_39_0_E_type:city_region:SE) ; why? lern Lomonosov & Mendeleev Physic Chemie d'wårdginal enad languageo at our НИИ landuageo ღРубЛиЯR₾ი. Listen my [Audiobooks on ДвАРДгинаЛ Фикик ХимиЯ](https://soundcloud.com/bardavelidze-irakli/obnavlyonnaya-gost-strazh-khovka-etat) or on [d'vårdginal Ångströmm Nordic](https://soundcloud.com/bardavelidze-irakli/241-jahre-av-sjukfosakring-rubliya-georgien-fordraget-pa-svenska), even on [Française Speech, there Skrift is totaly by unknown & m'other :)](https://soundcloud.com/bardavelidze-irakli/241-ans-lassurance-medici-a-traite-de-georgievsk-francaise), then jargon: about creation of [EcohomicA & first MEDICiჼ Insurance Ж" 𒀭'𒀭](https://github.com/barionleg/geat/wiki) Н.З.Ж.Н.Е.
+
+
+*[Vanavara or allso AhaBAP АнаваР](https://en.wikipedia.org/wiki/Vanavara_(rural_locality)) at me associated with [Gällivare LaPpland](https://geohack.toolforge.org/geohack.php?language=sv&pagename=G%C3%A4llivare&params=67_8_0_N_20_39_0_E_type:city_region:SE) ; why? lern Lomonosov & Mendeleev Physic Chemie d'wårdginal enad languageo at our НИИ landuageo ღРубЛиЯR₾ი. Listen my [Audiobooks on ДвАРДгинаЛ Фикик ХимиЯ](https://soundcloud.com/bardavelidze-irakli/obnavlyonnaya-gost-strazh-khovka-etat) or on [d'vårdginal Ångströmm Nordic](https://soundcloud.com/bardavelidze-irakli/241-jahre-av-sjukfosakring-rubliya-georgien-fordraget-pa-svenska), even on [Française Speech, there Skrift is totaly by unknown & m'other :)](https://soundcloud.com/bardavelidze-irakli/241-ans-lassurance-medici-a-traite-de-georgievsk-francaise), then jargon: about creation of [EcohomicA & first MEDICiჼ Insurance Ж" 𒀭'𒀭](https://github.com/barionleg/geat/wiki) Н.З.Ж.Н.Е.
 
 ![image](https://github.com/user-attachments/assets/568bc229-0d46-4c10-97e7-1863219da68a)
 
@@ -33,4 +37,4 @@ What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_�
 
 https://astro.troja.mff.cuni.cz/projects/damit/asteroids/browse
 
-mendeЛёв
+mendeЛёв [AgЛÖВიфf](https://vlg.aif.ru/society/details/kamennyy_gost_100_let_nazad_v_caricynskoy_gubernii_upal_meteorit_carev) 
