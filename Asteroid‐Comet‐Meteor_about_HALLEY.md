@@ -1,6 +1,6 @@
 [Spacekit: Asteroid‐Comet‐Meteor_about_HALLEY](https://github.com/aibolem/spacekit/wiki/Asteroid%E2%80%90Comet%E2%80%90Meteor_about_HALLEY)
 
-[![image](https://raw.githubusercontent.com/aibolem/spacekit/refs/heads/main/docs/kood_books/Halley's_Comet_animation.gif](https://de.wikipedia.org/wiki/Halleyscher_Komet)
+[![image](https://raw.githubusercontent.com/aibolem/spacekit/refs/heads/main/docs/kood_books/Halley's_Comet_animation.gif)](https://de.wikipedia.org/wiki/Halleyscher_Komet)
 
 Postmark
 
