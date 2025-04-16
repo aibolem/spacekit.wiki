@@ -3,5 +3,7 @@ ex. 'Victoria' Cli©K'°N
 [![image](https://github.com/aibolem/spacekit/assets/102619282/f4f693b0-4d37-4205-85c9-38b5a8ba9b9a)
 ](https://astro.troja.mff.cuni.cz/projects/damit/asteroids/browse)
 
+[Andra källor](https://astro.troja.mff.cuni.cz/projects/damit/pages/links)
+
 ![ol](https://github.com/user-attachments/assets/e4709fbd-a7ac-420b-b148-1b6ebd921ca9)
 https://github.com/aibolem/circlepack-chart/wiki/ol
