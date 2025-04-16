@@ -17,9 +17,13 @@ What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_�
 [![image](https://github.com/user-attachments/assets/e045e8d8-8ee6-4644-8a25-66a7d8e6c34a)
 ](https://paleohunters.ru/blog/article/tungusskiy-meteorit/)
 
-*Vanavara at me associated with [Gällivare](https://geohack.toolforge.org/geohack.php?language=sv&pagename=G%C3%A4llivare&params=67_8_0_N_20_39_0_E_type:city_region:SE) ; why? lern Physic Chemie d'wårdginal enad languageo at our НИИ landuageo ღРубЛиЯR₾ი. 
+*Vanavara at me associated with [Gällivare](https://geohack.toolforge.org/geohack.php?language=sv&pagename=G%C3%A4llivare&params=67_8_0_N_20_39_0_E_type:city_region:SE) ; why? lern Lomonosov & Mendeleev Physic Chemie d'wårdginal enad languageo at our НИИ landuageo ღРубЛиЯR₾ი. 
+
+![image](https://github.com/user-attachments/assets/568bc229-0d46-4c10-97e7-1863219da68a)
 
 [CÅSANÅSTRÄ MÅ₽$](https://barionleg.github.io/caifItaly/#m=4/60.95178/101.90918&l=Y/Ng/Wp&q=60%C2%B054%E2%80%B207%2C%20101%C2%B055%E2%80%B240&r=60.901944/101.927778/N%2060%C2%B054%E2%80%B27%E2%80%B3%20E%20101%C2%B055%E2%80%B240%E2%80%B3)
 скАРты с козанаштре Учите: НОРДЭ©K & Шведский; и конечно жек ЯРЛЗЫК вашых предков рутс с нашегО НИИ Визучения гРАДов в ВысокогОРных МассиВАХ; _ ваах! 
 
 https://astro.troja.mff.cuni.cz/projects/damit/asteroids/browse
+
+mendeЛёв
