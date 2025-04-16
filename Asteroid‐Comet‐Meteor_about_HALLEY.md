@@ -5,7 +5,7 @@
 I knew Commet HalleY have to arrive at 2076, but today I find out it will hapends at 2061's 28'th Jully by modern Grigorujan Calendar; 
  At that moon, bÅvP (bÅvP eller boende och vridande Planet) or even it could be a huge Asteroid, I live at the time, there is 13 moon phases, but month are shorted to the 12, because of some other factors, not attached to Metrology or Meteorology; even probably early builded replicas like planetariums, concert sales or Ckulturhuset are used for other purposes and at all I not reject, that all so called sciense are minimized to theatral scens, and different peoples groups casting to play satiric short roles in retranslated so called Tv's or Cable Video Sendnungs; I guess even different epochues and neigthbour or not neighbour planets, moons, asteroids and habitable meteores Teleported_Telemetric_or_data_Signals are also retranslated like a lokal ... at many societys peoples groups thinking that survive strongest; but they not thinked about a past, that grat murseum_Citys & Ackadembourgs not builded on that principals ... I guess many or even almost all literature creations was token like a history, wich I call histeria and it is different thema, then I would like to registrate at my digital dairy. 
 
-What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_метеорит) exploded in atmosphere over [Vanavara](https://www.flightconnections.com/sv/flyg-fran-ses-till-vaq) at year 1908 was the part of [HalleY](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?des=1P)
+What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_метеорит) exploded in atmosphere over [Vanavara*](https://www.flightconnections.com/sv/flyg-fran-ses-till-vaq) at year 1908 was the part of [HalleY](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?des=1P)
 
 [![image](https://github.com/user-attachments/assets/f557af98-79e2-4a9a-9d9d-fa3cd629849e)
 ](https://en.wikipedia.org/wiki/Halley%27s_Comet#/media/File:Lspn_comet_halley.jpg)
@@ -16,5 +16,10 @@ What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_�
 
 [![image](https://github.com/user-attachments/assets/e045e8d8-8ee6-4644-8a25-66a7d8e6c34a)
 ](https://paleohunters.ru/blog/article/tungusskiy-meteorit/)
+
+*Vanavara at me associated with [Gällivare](https://geohack.toolforge.org/geohack.php?language=sv&pagename=G%C3%A4llivare&params=67_8_0_N_20_39_0_E_type:city_region:SE) ; why? lern Physic Chemie d'wårdginal enad languageo at our НИИ landuageo ღРубЛиЯR₾ი. 
+
+[CÅSANÅSTRÄ MÅ₽$](https://barionleg.github.io/caifItaly/#m=4/60.95178/101.90918&l=Y/Ng/Wp&q=60%C2%B054%E2%80%B207%2C%20101%C2%B055%E2%80%B240&r=60.901944/101.927778/N%2060%C2%B054%E2%80%B27%E2%80%B3%20E%20101%C2%B055%E2%80%B240%E2%80%B3)
+скАРты с козанаштре Учите: НОРДЭ©K & Шведский; и конечно жек ЯРЛЗЫК вашых предков рутс с нашегО НИИ Визучения гРАДов в ВысокогОРных МассиВАХ; _ ваах! 
 
 https://astro.troja.mff.cuni.cz/projects/damit/asteroids/browse
