@@ -7,7 +7,13 @@ Postmark
 I knew Commet HalleY have to arrive at 2076, but today I find out it will hapends at 2061's 28'th Jully by modern Grigorujan Calendar; 
  At that moon, bÅvP (bÅvP eller boende och vridande Planet) or even it could be a huge Asteroid, I live at the time, there is 13 moon phases, but month are shorted to the 12, because of some other factors, not attached to Metrology or Meteorology; even probably early builded replicas like planetariums, concert sales or Ckulturhuset are used for other purposes and at all I not reject, that all so called sciense are minimized to theatral scens, and different peoples groups casting to play satiric short roles in retranslated so called Tv's or Cable Video Sendnungs; I guess even different epochues and neigthbour or not neighbour planets, moons, asteroids and habitable meteores Teleported_Telemetric_or_data_Signals are also retranslated like a lokal ... at many societys peoples groups thinking that survive strongest; but they not thinked about a past, that grat murseum_Citys & Ackadembourgs not builded on that principals ... I guess many or even almost all literature creations was token like a history, wich I call histeria and it is different thema, then I would like to registrate at my digital dairy. 
 
-[![image](https://raw.githubusercontent.com/aibolem/spacekit/refs/heads/main/docs/kood_books/Halley's_Comet_animation.gif)](https://de.wikipedia.org/wiki/Halleyscher_Komet)
+stellar magnitudes e-broschure
+
+https://aibolem.github.io/spacekit/docs/kood_books/Stellar_magnitudes_5Page10.pdf
+
+in future I have to calculate and attach d'wårdginal stellar magnitudes by Kelvin ©°lor to the vår enad solar konglamerat, eller SPACECKRÅft
+
+[![image](https://github.com/user-attachments/assets/30e7b149-acc4-469e-9b0e-49fd6ec8d57e)](https://aibolem.github.io/spacekit/examples/nearest_solar/index.html)
 
 What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_метеорит) exploded in atmosphere over [Vanavara*](https://www.flightconnections.com/sv/flyg-fran-ses-till-vaq) at year 1908 was the part of [HalleY](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?des=1P)
 
