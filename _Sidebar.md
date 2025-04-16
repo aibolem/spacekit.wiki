@@ -8,7 +8,8 @@ ex. 'Victoria' Cli©K'°N
 ![ol](https://github.com/user-attachments/assets/e4709fbd-a7ac-420b-b148-1b6ebd921ca9)
 https://github.com/aibolem/circlepack-chart/wiki/ol
 
-Comet Catalogue
+[Comet Catalogue
+](http://www.aerith.net/comet/catalog/index-periodic.html)
 
 [![image](https://github.com/user-attachments/assets/e6f21aff-a5e8-433f-82a5-107dfc185364)
 ](http://www.aerith.net/comet/catalog/index-periodic.html)
