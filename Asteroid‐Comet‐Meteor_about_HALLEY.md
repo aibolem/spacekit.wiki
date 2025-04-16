@@ -7,9 +7,6 @@ I knew Commet HalleY have to arrive at 2076, but today I find out it will hapend
 
 What if [Asteroid Tunguska](https://ru.wikipedia.org/wiki/Тунгусский_метеорит) exploded in atmosphere over [Vanavara*](https://www.flightconnections.com/sv/flyg-fran-ses-till-vaq) at year 1908 was the part of [HalleY](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?des=1P)
 
-[![image](https://github.com/user-attachments/assets/f557af98-79e2-4a9a-9d9d-fa3cd629849e)
-](https://en.wikipedia.org/wiki/Halley%27s_Comet#/media/File:Lspn_comet_halley.jpg)
-
  wich baipass at 1910, as well at 1908 bypass also  [Энке](https://ru.wikipedia.org/wiki/Комета_Энке) [Encke](http://www.aerith.net/comet/catalog/index-periodic.html)
 
 (du not mix with asteroid [Eckert](https://3d-asteroids.space/asteroids/1750-Eckert))
