@@ -54,3 +54,110 @@ ref.
 docs 50%
 
 ![image](https://github.com/aibolem/spacekit/assets/102619282/d58ab3b8-0345-4027-9a5c-ba9a358cfef1)
+
+___
+___
+
+BrightStarsCalalog
+
+[readme](https://github.com/aibolem/spacekit/blob/main/BrightStarsCalalog/readme.md)
+
+
+https://aibolem.github.io/spacekit/examples/test_add_remove_objects/index.html
+
+
+![image](https://github.com/user-attachments/assets/906d6781-3ea3-4e53-a88a-cabf16a1ca5f)
+
+https://aibolem.github.io/spacekit/BrightStarsCalalog/Translatedcopyofguide.html
+
+![image](https://github.com/user-attachments/assets/e040100f-f802-4dde-b042-9c202b926f64)
+
+Ocean Worlds of the Solar System
+
+https://aibolem.github.io/spacekit/BrightStarsCalalog/4413_OceanWorlds_litho4.pdf
+
+![image](https://github.com/user-attachments/assets/89349e23-328b-4f7d-9911-202119f3a30b)
+
+några bilder
+
+PIA20213_800w.jpg 
+
+[PIA20213_800w.jpg](https://github.com/aibolem/spacekit/blob/main/BrightStarsCalalog/PIA20213_800w.jpg)
+
+PIA20465_800w.jpg 
+
+[PIA20465_800w.jpg](https://github.com/aibolem/spacekit/blob/main/BrightStarsCalalog/PIA20465_800w.jpg)
+
+
+PIA20473_800w.jpg
+
+[PIA20473_800w.jpg](https://github.com/aibolem/spacekit/blob/main/BrightStarsCalalog/PIA20473_800w.jpg)
+
+PIA20732_800w.jpg 
+
+[PIA20732_800w.jpg](https://github.com/aibolem/spacekit/blob/main/BrightStarsCalalog/PIA20732_800w.jpg)
+
+PIA21590_800w.jpg
+
+[PIA21590_800w.jpg](https://github.com/aibolem/spacekit/blob/main/BrightStarsCalalog/PIA21590_800w.jpg)
+
+
+[new horizons .glb  data for 3d viewer](https://github.com/aibolem/spacekit/blob/main/BrightStarsCalalog/New_Horizons.glb)
+
+https://github.com/barionleg/Online3DViewer/wiki
+
+![image](https://github.com/user-attachments/assets/e0585e3e-e325-4a0f-b87b-287f804984c3)
+
+with 3.39 m² plate antenne
+
+![image](https://github.com/user-attachments/assets/1faff46a-0eb3-42d3-9db9-f8706c4cdc85)
+
+
+not so much pupils imagine why flags are at all. so called "unsere" flaggan eller US (ICE) draPpå gäller röda och blå spectrums linjer från vår relativa cirlar av ca 500 soler. men vem bryrs ... jag är tvungen att åtterkalla allt kommande "säljer" (არსება) för att hindra deras diskrimineringen också. på 30 år vänta det som ar mitt, är för mycket och att de spelar vilda och okunniga ger inget enshuldigung (ursäkt) till dom (eller dom vårdarna, varken servisepers.). Tack! 
+
+https://aibolem.github.io/spacekit/BrightStarsCalalog/article-6.webp
+
+![image](https://github.com/user-attachments/assets/288322ac-0762-46ab-817f-2f4efabe0bd1)
+
+docs: https://aibolem.github.io/spacekit/docs/index.html
+
+modules: https://aibolem.github.io/spacekit/docs/modules.html
+
+___
+
+VÄdERSTATIONS MODELINGS or SIMULATEd TERAforming
+___
+
+[PALEOMAP ka](https://aibolem.github.io/spacekit/docs/kood_books/PALEOMAP%20PaleoAtlas%20for%20GPlates%20v2/kA_PALEOMAP_PaleoAtlas.html)
+
+![image](https://github.com/user-attachments/assets/37f50d07-3a9f-41bf-9100-cff4e93ad474)
+
+![image](https://github.com/user-attachments/assets/97665c0b-0fd6-4d97-ac9e-db8e698f50a6)
+
+![image](https://github.com/user-attachments/assets/1ee3e137-5304-40b4-9135-90db023b995b)
+
+
+[PALEOMAP uR. Physic Chemie d'wårdginal enad dialect Pycckuü](https://aibolem.github.io/spacekit/docs/kood_books/PALEOMAP%20PaleoAtlas%20for%20GPlates%20v2/uR_PALEOMAP_PaleoAtlas_for_GPlatesv2.html)
+
+![image](https://github.com/user-attachments/assets/bd3b088d-0474-4391-ba02-f8f9258b08a3)
+
+
+[PALEOMAP eИ .იk](https://aibolem.github.io/spacekit/docs/kood_books/PALEOMAP%20PaleoAtlas%20for%20GPlates%20v2/PALEOMAPPaleoAtlasforGPlatesv2.html)
+
+![image](https://github.com/user-attachments/assets/c46ba1e3-095e-4532-a9a0-5f80067cae9c)
+
+Звездная активность, маскирующаяся под планеты 
+
+Обитаемая зона М-карлика Глизе 581
+
+https://aibolem.github.io/spacekit/docs/kood_books/Ru_gj582g_glise_1407.1049.pdf
+
+Stellar_magnitudes
+
+https://aibolem.github.io/spacekit/docs/kood_books/Stellar_magnitudes_5Page10.pdf
+
+Stellar Activity Masquerading as Planets in the Habitable Zone of the M dwarf Gliese 581
+
+https://aibolem.github.io/spacekit/docs/kood_books/gj582g_glise_1407.1049.pdf
+
+... mm
