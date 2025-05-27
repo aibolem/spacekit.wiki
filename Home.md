@@ -1,5 +1,7 @@
 # [Welcome to the spacekit wiki!](https://github.com/aibolem/spacekit/wiki)
 
+https://github.com/aibolem/spacekit/blob/main/docs/kood_books/readme.md
+
 # ©kood_books
 # _©yclum Alléeß 🥥 nix gebraucht jet 🙌_
 
