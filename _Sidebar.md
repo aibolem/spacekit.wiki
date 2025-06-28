@@ -15,3 +15,5 @@ https://github.com/aibolem/circlepack-chart/wiki/ol
 ](http://www.aerith.net/comet/catalog/index-periodic.html)
 
 [![image](https://raw.githubusercontent.com/aibolem/spacekit/refs/heads/main/docs/kood_books/Halley's_Comet_animation.gif)](https://de.wikipedia.org/wiki/Halleyscher_Komet)
+
+[![dbAPiooNЁRd]()](https://ru.wikipedia.org/wiki/Пионер-Венера-1
