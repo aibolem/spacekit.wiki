@@ -16,4 +16,4 @@ https://github.com/aibolem/circlepack-chart/wiki/ol
 
 [![image](https://raw.githubusercontent.com/aibolem/spacekit/refs/heads/main/docs/kood_books/Halley's_Comet_animation.gif)](https://de.wikipedia.org/wiki/Halleyscher_Komet)
 
-[![dbAPiooNЁRd](https://github.com/aibolem/spacekit/blob/main/docs/db%CE%9BPioneerd_PaTchee.png)](https://ru.wikipedia.org/wiki/Пионер-Венера-1
+[![dbAPiooNЁRd](https://github.com/aibolem/spacekit/blob/main/docs/db%CE%9BPioneerd_PaTchee.png)](https://ru.wikipedia.org/wiki/Пионер-Венера-1)
