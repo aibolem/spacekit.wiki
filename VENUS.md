@@ -67,3 +67,4 @@ The Reflectance and Color Selector dialog is used to choose Color, and its assoc
 
 &
 
+[ЯRdkIT ЯДЕР ск ИТ ](https://github.com/aibolem/spacekit/wiki/%D0%AFRdkIT)
