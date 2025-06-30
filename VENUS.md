@@ -41,6 +41,7 @@ https://en.wikipedia.org/wiki/Reflection_coefficient
 [Подробнее](https://commons.wikimedia.org/wiki/File:Partial_transmittance.gif)
 A wave is partially transmitted and partially reflected when the medium through which it travels suddenly changes. The reflection coefficient determines the ratio of the reflected wave amplitude to the incident wave amplitude
 
+https://github.com/aibolem/dbrein/wiki/curve25519nxt
 
 [![image](https://github.com/user-attachments/assets/0ee4c511-ff58-4cde-b8c3-f3ea6926b8f3)
 ](https://www.google.com/search?q=high+reflective+colors+kelvin&sca_esv=f7a3d7663a73d1dc&sxsrf=AE3TifMVzgjBnQr2bgFoF22epfdoLWaavw%3A1751209144338&ei=uFRhaKa5FLz-nsEP2NzugA0)
