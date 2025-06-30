@@ -16,4 +16,17 @@ https://github.com/aibolem/circlepack-chart/wiki/ol
 
 [![image](https://raw.githubusercontent.com/aibolem/spacekit/refs/heads/main/docs/kood_books/Halley's_Comet_animation.gif)](https://de.wikipedia.org/wiki/Halleyscher_Komet)
 
+# dbÅ℞I/ØNEERd bЯЁнф\IЯRÅdb
+
 [![dbAPiooNЁRd](https://github.com/aibolem/spacekit/blob/main/docs/db%CE%9BPioneerd_PaTchee.png)](https://ru.wikipedia.org/wiki/Пионер-Венера-1)
+
+[Jonosfär](https://sv.wikipedia.org/wiki/Jonosfär)
+
+![image](https://github.com/user-attachments/assets/24e24f3f-08de-47ed-83df-401e541fe94f)
+
+[Резонанс_Шумана](https://ru.wikipedia.org/wiki/Резонанс_Шумана)
+
+![image](https://github.com/user-attachments/assets/a3ccd51f-d10a-41bc-847a-5bbb656de2d8)
+
+
+A.g.löB
