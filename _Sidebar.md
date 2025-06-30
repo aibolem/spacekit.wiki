@@ -26,7 +26,7 @@ https://github.com/aibolem/circlepack-chart/wiki/ol
 
 [Резонанс_Шумана](https://ru.wikipedia.org/wiki/Резонанс_Шумана)
 
-![image](https://github.com/user-attachments/assets/a3ccd51f-d10a-41bc-847a-5bbb656de2d8)
-
+[![image](https://github.com/user-attachments/assets/a3ccd51f-d10a-41bc-847a-5bbb656de2d8)
+](https://github.com/barionleg/leaflet.control.opacity/wiki)
 
 A.g.löB
