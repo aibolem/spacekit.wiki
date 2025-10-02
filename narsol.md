@@ -1,4 +1,7 @@
-[Welcome to NÄRSOL on our SPACECRAFT ](https://github.com/aibolem/spacekit/wiki/narsol/)
+[Welcome to NÄRSOL* on our SPACECRAFT ](https://github.com/aibolem/spacekit/wiki/narsol/)
+
+* NÄRSOLÅR i entligeჼ
+
 
 to made smoothed zoom see: [map‐zoom‐pan‐t](https://github.com/aibolem/spacekit/wiki/map‐zoom‐pan‐t/)
 
