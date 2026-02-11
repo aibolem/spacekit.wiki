@@ -2,6 +2,7 @@
 
 * NÄRSOLÅR i entligeჼ
 
+# NARSOL_NEAREST_SOLAR_SYSTEMS_AND_DATA
 
 to made smoothed zoom see: [map‐zoom‐pan‐t](https://github.com/aibolem/spacekit/wiki/map‐zoom‐pan‐t/)
 
